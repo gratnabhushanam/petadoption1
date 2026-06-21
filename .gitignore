@@ -1,0 +1,38 @@
+# Dependencies
+node_modules/
+/pet-adoption-frontend/node_modules/
+
+# Production build outputs
+dist/
+/pet-adoption-frontend/dist/
+target/
+/backend/target/
+
+# Environment files
+.env
+.env.local
+.env.production
+.env.development
+.env.staging
+
+# IDEs and editors
+.idea/
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+.classpath
+.project
+.factorypath
+.settings/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Zip files
+*.zip
+
